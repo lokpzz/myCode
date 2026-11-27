@@ -1,0 +1,27 @@
+<div id="app">
+    <my-comp></my-comp> <!-- 使用组件：短横线命名 -->
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+    // ① 定义组件
+    const MyComp = {
+        template: `<div>全局组件</div>`
+    }
+    const LocalComp = {
+        template: `<div>局部组件</div>`
+    }
+
+    const app = Vue.createApp({
+        components: {                 // ② 局部注册
+            'local-comp': LocalComp
+        },
+        template: `<div>
+                 <my-comp></my-comp>
+                 <local-comp></local-comp>
+               </div>`
+    })
+
+    app.component('my-comp', MyComp) // ③ 全局注册（必须在 mount 之前）
+    app.mount('#app')
+</script>

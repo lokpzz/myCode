@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue3 基础</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        {{ message }}
+    </div>
+
+    <!-- Vue3 开发版CDN -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+        // 解构 createApp
+        const { createApp } = Vue
+
+        createApp({
+            data() {
+                return {
+                    message: '你好 小黑！Vue3'
+                }
+            }
+        }).mount('#app') // 挂载
+
+    </script>
+</body>
+
+</html>

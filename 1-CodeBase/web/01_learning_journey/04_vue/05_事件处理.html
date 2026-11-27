@@ -1,0 +1,25 @@
+<div id="app">
+    <p>计数：{{ count }}</p>
+    <button @click="add">+1</button>
+    <button @click="addNum(5)">+5</button>
+    <button @click="showMsg('hello', $event)">传参并拿事件对象</button>
+    <input @blur="onBlur" placeholder="失去焦点时提示">
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+    Vue.createApp({
+        setup() {
+            const count = Vue.ref(0)
+
+            const add = () => { count.value++ }               // 无参方法
+            const addNum = (n) => { count.value += n }        // 带参方法
+            const showMsg = (text, e) => {                    // 需要事件对象时用 $event 传入
+                alert(text + '，事件类型：' + e.type)
+            }
+            const onBlur = () => { alert('输入框失去焦点了') }
+
+            return { count, add, addNum, showMsg, onBlur }
+        }
+    }).mount('#app')
+</script>

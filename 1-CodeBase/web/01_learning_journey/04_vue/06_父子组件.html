@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<body>
+    <div id="app">
+        <child :msg="title" :num="10"></child>
+    </div>
+
+    <!-- ✅ 必须先引入Vue！ -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+        const Child = {
+            props: ['msg', 'num'],
+            template: `<div>{{ msg }} - {{ num }}</div>`
+        }
+
+        Vue.createApp({
+            components: { child: Child },
+            setup() {
+                const title = Vue.ref('父组件的数据')
+                return { title }
+            }
+        }).mount('#app')
+    </script>
+</body>
+
+</html>

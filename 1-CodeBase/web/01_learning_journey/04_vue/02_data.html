@@ -1,0 +1,17 @@
+<div id="app">
+  <p>{{ msg }}</p>
+  <button @click="change">修改</button>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+  const app = Vue.createApp({
+    setup() {
+      const msg = Vue.ref('Hello Vue')      // 定义响应式数据
+      const change = () => { msg.value = '已修改' }   // 箭头函数定义方法
+      // 也可以： function change() { msg.value = '已修改' }
+      return { msg, change }                // ★ 必须 return，否则模板取不到
+    }
+  })
+  app.mount('#app')                         // 挂载到容器
+</script>

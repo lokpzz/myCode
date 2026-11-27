@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<body>
+    <!-- 1. 先写DOM容器 -->
+    <div id="app">
+        <ul>
+            <li v-for="(item, index) in items">
+                {{ index }} - {{ item }}
+            </li>
+        </ul>
+        <button @click="add">添加新水果</button>
+    </div>
+
+    <!-- 2. 再引入Vue -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <!-- 3. 最后执行创建+挂载（你问的这种链式写法） -->
+    <script>
+        Vue.createApp({
+            setup() {
+                const items = Vue.ref(['苹果', '香蕉', '橙子'])
+                const add = () => {
+                    items.value.push('新水果')
+                }
+                return { items, add }
+            }
+        }).mount('#app')
+    </script>
+</body>
+
+</html>

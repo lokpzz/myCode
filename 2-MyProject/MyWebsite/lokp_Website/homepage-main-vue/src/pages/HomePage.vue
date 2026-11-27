@@ -1,0 +1,25 @@
+<script setup>
+const emit = defineEmits(['navigate'])
+function handleClick(event) {
+  const link = event.target.closest('a.study-entry')
+  if (!link) return
+  event.preventDefault()
+  emit('navigate', 'plan')
+}
+</script>
+<template>
+<div @click="handleClick"><div id="zyyo-loading"><div id="zyyo-loading-center"></div></div><div class="zyyo-filter"></div>
+<main class="zyyo-main"><aside class="zyyo-left">
+  <div class="left-div profile-card"><div class="logo"></div><div class="profile-name">lokpzz</div><div class="profile-subtitle">持续探索，保持热爱</div><div class="profile-info"><div class="left-des-item">📍 <span>江西省抚州市</span></div><div class="left-des-item">🎓 <span>东华理工大学 · 大三</span></div><div class="left-des-item">💻 <span>软件工程学生</span></div></div></div>
+  <div class="left-div"><div class="side-heading">兴趣标签</div><div class="tag-list"><span>马拉松</span><span>跑者</span><span>算法竞赛</span></div></div>
+  <div class="left-div"><div class="side-heading">最近动态</div><div class="side-timeline"><p>● 网站上线<br>　2026.11.13</p><p>○ 计划接入域名<br>　2026.11.14</p></div></div>
+</aside><section class="zyyo-right"><header><div class="index-logo"></div><div class="welcome">你好，我是 <span class="gradientText">lokpzz</span></div><div class="description intro-welcome">欢迎来到我的个人网站。这里记录我的学习、兴趣与成长。</div>
+<nav class="iconContainer" aria-label="社交链接">
+<a class="iconItem" href="https://github.com/lokpzz/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="social-icon" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.28-2.6 5.23-5.08 5.5.4.35.75 1.02.75 2.06V22c0 .29.2.64.76.53A11.1 11.1 0 0 0 12 .9Z"/></svg><span class="iconTip">GitHub</span></a>
+<a class="iconItem" href="https://space.bilibili.com/" target="_blank" rel="noopener noreferrer" aria-label="哔哩哔哩"><svg class="social-icon" viewBox="0 0 24 24"><path d="M8.2 2.2a1 1 0 0 1 1.4 0L12 4.6l2.4-2.4a1 1 0 1 1 1.4 1.4L14.8 4.6h2.7A3.5 3.5 0 0 1 21 8.1v9.4a3.5 3.5 0 0 1-3.5 3.5h-11A3.5 3.5 0 0 1 3 17.5V8.1a3.5 3.5 0 0 1 3.5-3.5h2.7L8.2 3.6a1 1 0 0 1 0-1.4ZM5 9v8.5c0 .8.7 1.5 1.5 1.5h11c.8 0 1.5-.7 1.5-1.5V9H5Zm4 2a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1Zm6 0a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1Z"/></svg><span class="iconTip">B站：lokpzz</span></a>
+<div class="iconItem contactItem" tabindex="0" title="QQ：2943572156" aria-label="QQ：2943572156"><img class="social-icon" src="/static/svg/qq-white.svg" alt=""><span class="iconTip">2943572156</span></div><div class="iconItem contactItem" tabindex="0" title="邮箱：2943572156@qq.com" aria-label="邮箱：2943572156@qq.com"><svg class="social-icon" viewBox="0 0 24 24"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5Zm2 .2v.4l8 5.8 8-5.8v-.4H4Zm16 2.8-8 5.8L4 8v11h16V8Z"/></svg><span class="iconTip">2943572156@qq.com</span></div></nav></header>
+<section><div class="title">skill</div><div class="skill-panel"><div class="skill-grid" aria-label="开发技术品牌图标"><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/openjdk/E76F00" alt="Java"><span>Java</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/c/A8B9CC" alt="C"><span>C</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/cplusplus/00599C" alt="C++"><span>C++</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML"><span>HTML</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/css/663399" alt="CSS"><span>CSS</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript"><span>JavaScript</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/vuedotjs/4FC08D" alt="Vue"><span>Vue</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js"><span>Node.js</span></div><div class="skill-item"><img class="skill-mark" src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL"><span>MySQL</span></div></div></div></section>
+<section class="site-section"><div class="title">站内内容</div><div class="site-cards"><div class="site-card">站内随笔<small>记录日常想法与学习心得</small></div><a class="site-card study-entry" href="/study-plan">学习计划<small>七周复习 · 知识掌握 · 每日学习</small></a><div class="site-card">项目<small>整理我的作品与实践</small></div></div></section><footer>lokpzz © 2026</footer></section></main>
+</div>
+</template>
+
